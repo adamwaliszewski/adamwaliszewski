@@ -2,7 +2,7 @@
 
 Pharmacist turned data product leader. By day I lead product at WPP, building data and AI tools for campaign planning.
 
-On the side I still build. These are things I made myself, most of them for real people I know.
+On the side I still build, and I start with discovery, not code. These are things I made myself, most of them for real people I know.
 
 ## Health
 
@@ -16,7 +16,7 @@ On the side I still build. These are things I made myself, most of them for real
 Therapists give children exercises to do at home, and families rarely do them. In 8 of 9 families we talked to, exercises happen at most 3 days a week. Research changed the problem: parents need a stable, doable place for exercises in an ordinary day. I'm testing two approaches to it:
 
 - **Moments** *(coming soon)*: ties exercises to fixed moments of the day, e.g. a short list "before dinner". Prototype.
-- **Stories** *(coming soon)*: a second approach to the same problem. Prototype.
+- **Stories app** *(coming soon)*: a second approach to the same problem. Prototype.
 
 ---
 
