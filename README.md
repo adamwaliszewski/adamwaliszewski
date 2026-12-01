@@ -18,6 +18,11 @@ Therapists give children exercises to do at home, and families rarely do them. I
 - **Moments** *(coming soon)*: ties exercises to fixed moments of the day, e.g. a short list "before dinner". Prototype.
 - **Stories app** *(coming soon)*: a second approach to the same problem. Prototype.
 
+## Product work
+
+- **[Out of the Bubble](https://github.com/adamwaliszewski/product-tools/tree/main/mastermind-cards)**: a 24-card deck for mastermind groups of senior product managers. I ran such a group for POs from 2023 to 2025.
+- **[Qlaunch](https://github.com/adamwaliszewski/product-tools/tree/main/qlaunch)**: an Obsidian plugin for when you remember neither a note's name nor where you put it. Press one hotkey and type the first thing that comes to mind. The [PRD](https://github.com/adamwaliszewski/product-tools/blob/main/qlaunch/docs/product/prd.md) explains every product decision.
+
 ---
 
 [adamwaliszewski.com](https://adamwaliszewski.com) · [LinkedIn](https://www.linkedin.com/in/adamwaliszewski)
