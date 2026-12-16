@@ -23,6 +23,7 @@ Therapists give children exercises to do at home, and families rarely do them. I
 - **[Out of the Bubble](https://github.com/adamwaliszewski/product-tools/tree/main/mastermind-cards)**: a 24-card deck for mastermind groups of senior product managers. I ran such a group for POs from 2023 to 2025.
 - **[Qlaunch](https://github.com/adamwaliszewski/product-tools/tree/main/qlaunch)**: an Obsidian plugin for when you remember neither a note's name nor where you put it. Press one hotkey and type the first thing that comes to mind. The [PRD](https://github.com/adamwaliszewski/product-tools/blob/main/qlaunch/docs/product/prd.md) explains every product decision.
 - **[Theme Explorer](https://github.com/adamwaliszewski/product-tools/tree/main/theme-explorer)**: an agent skill for interview synthesis. It turns 5–30 transcripts into a ranked heatmap of what came up, for whom and how strongly, with every quote checked against the source. A synthesis that took a researcher about five person-days now takes about an hour.
+- **[Transcript Cleanup](https://github.com/adamwaliszewski/product-tools/tree/main/transcript-cleanup)**: an agent skill that turns garbled meeting transcripts into clean, quotable Markdown. Terms come from a glossary you own, and anything unclear is asked about, never guessed.
 
 ---
 
